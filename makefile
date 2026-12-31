@@ -16,9 +16,9 @@ clean:
 
 deps:
 	rm -rf deps || true
-mkdir -p deps
-openssl req -x509 -newkey rsa:2048 -nodes -keyout deps/server.pem -out deps/server.crt -days 3650 -subj "/CN=*.backloop.dev"
-echo "*.backloop.dev" > deps/commonName.txt
+	mkdir -p deps
+	openssl req -x509 -newkey rsa:2048 -nodes -keyout deps/server.pem -out deps/server.crt -days 3650 -subj "/CN=*.backloop.dev"
+	echo "*.backloop.dev" > deps/commonName.txt
 
 
 $(SCHEMES): deps
