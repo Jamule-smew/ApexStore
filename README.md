@@ -1,5 +1,5 @@
 
-<img width="1254" height="1254" alt"ApexStore-Symbol" src="https://github.com/user-attachments/assets/7bcc071f-28d3-42b2-8588-7c408810be69">
+<img alt"ApexStore-Symbol" src="https://github.com/user-attachments/assets/7bcc071f-28d3-42b2-8588-7c408810be69">
 
 # ApexStore 
 [![GitHub Release](https://img.shields.io/github/v/release/nyasami/ksign?style=for-the-badge&color=3c94fc)](https://github.com/Jamule-smew/ApexStore/releases/latest)
