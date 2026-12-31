@@ -1,18 +1,18 @@
 
-<img src="https://github.com/user-attachments/assets/986892f9-c32f-448d-a24e-ba8659203fbf" height="200">
+<img width="1254" height="1254" alt"ApexStore Symbol" src="https://github.com/user-attachments/assets/7bcc071f-28d3-42b2-8588-7c408810be69" />
 
 # ApexStore 
-[![GitHub Release](https://img.shields.io/github/v/release/nyasami/ksign?style=for-the-badge&color=3c94fc)](https://github.com/nyasami/ksign/releases/latest) 
-[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/nyasami/ksign/total?style=for-the-badge&color=6bc563)](https://github.com/nyasami/ksign/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/nyasami/ksign?style=for-the-badge&color=3c94fc)](https://github.com/Jamule-smew/ApexStore/releases/latest)
+[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/nyasami/ksign/total?style=for-the-badge&color=6bc563)](https://github.com/Jamule-smew/ApexStore/releases)
 
-Had you ever wished fpr an ALL-in-One Signer?
+Had you ever wished for an ALL-in-One Signer?
 Here is one.
 
 ## Why?
 Have you been tired of switching apps and have limits and so on. Now its over!
 
 ## Help
-You can create your Issue at [Issue](https://github.com/Nyasami/Ksign-public/issues), this will also be the place for you to request a new feature so feel free to make one!
+You can create your Issue at [Issue](https://github.com/Jamule-smew/ApexStore/issues), this will also be the place for you to request a new feature so feel free to make one!
 
 You can also join ApexStore Discord [here](https://discord.gg/AjcZsDkXd) for better communication.
 
