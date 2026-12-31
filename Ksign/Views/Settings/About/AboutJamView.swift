@@ -1,5 +1,5 @@
 //
-//  AboutNyaView.swift
+//  AboutJamView.swift
 //  Ksign
 //
 //  Created by Nagata Asami on 23/5/25.
@@ -10,7 +10,7 @@ import NimbleViews
 import NimbleJSON
 
 // MARK: - View
-struct AboutNyaView: View {
+struct CreditsView: View {
 	private let _dataService = NBFetchService()
 	
 	@State private var shouldShowPatchNotes = false
@@ -49,12 +49,12 @@ struct AboutNyaView: View {
             .listRowBackground(EmptyView())
 			
 			NBSection(.localized("Credits")) {
-				_credit(name: "Nyasami", desc: "Developer", github: "nyasami")
+				_credit(name: "Jamule", desc: "Developer", github: "Jamule-smew")
 			}
 			
 			NBSection("Special thanks!") {
 				Group {
-					Text(.localized("This couldn't have been done without the original Feather devs! ❤️"))
+					Text(.localized("This couldn't have been done without the original Feather and KSign devs!"))
 						.foregroundStyle(.secondary)
 						.padding(.vertical, 2)
 				}
@@ -64,7 +64,7 @@ struct AboutNyaView: View {
             NBSection("Acknowledgements") {
                 NavigationLink(destination: AboutView()) {
                     HStack {
-                        Text("About the original Feather")
+                        Text("About the original Feather and KSign")
                         Spacer()
                     }
                 }
@@ -85,8 +85,8 @@ struct AboutNyaView: View {
 	
 	private func _showPatchNotes() {
 		UIAlertController.showAlertWithOk(
-			title: .localized("From Nyasami, Version \(Bundle.main.version)"),
-			message: .localized("This version introduces:\n\n- Optimization for iOS 26\n- Bulk installation support for multiple apps\n- idevice installation method\n- Custom injection path & support for injecting tweaks into App Extensions\n- Support for .bundle files as tweaks (copied directly into the app bundle)\n- rsd support\n- Fix empty display name handling in Info.plist\n- Fix URL scheme issues for Ksign\n- Fix codesigning errors on specific apps with unusual bundle structures\n- Localization updates for German, Russian, Arabic, and Vietnamese"),
+			title: .localized("From Jamule, Version \(Bundle.main.version)"),
+			message: .localized("This is the first version so expect bugs!"),
 			isCancel: true,
 			thankYou: true
 		)
@@ -94,7 +94,7 @@ struct AboutNyaView: View {
 }
 
 // MARK: - Extension: view
-extension AboutNyaView {
+extension CreditsView {
 	@ViewBuilder
 	private func _credit(
 		name: String?,
