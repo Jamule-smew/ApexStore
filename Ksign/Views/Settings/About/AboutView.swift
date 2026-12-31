@@ -3,6 +3,7 @@
 //  Feather
 //
 //  Created by samara on 30.04.2025.
+//  Modified by [Dein Name] in 2026.
 //
 
 import SwiftUI
@@ -12,10 +13,9 @@ import NimbleJSON
 // MARK: - View
 struct AboutView: View {
 	@State private var _credits: [CreditsModel] = [
-		.init(name: "C", desc: "Developer", github: "claration"),
-		.init(name: "Asami", desc: "Developer", github: "Nyasami"),
-		.init(name: "Lakhan Lothiyi", desc: "AltStore Repositories", github: "llsc12"),
+		.init(name: "Jamule", desc: "Creator & Developer", github: "Jamule-smew")
 	]
+	
 	// MARK: Body
 	var body: some View {
 		NBList(.localized("About")) {
@@ -28,30 +28,10 @@ struct AboutView: View {
 				}
 			}
 			
-		}
-	}
-}
-
-// MARK: - Extension: view
-extension AboutView {
-	@ViewBuilder
-	private func _credit(
-		name: String?,
-		desc: String?,
-		github: String
-	) -> some View {
-		FRIconCellView(
-			title: name ?? github,
-			subtitle: desc ?? "",
-			iconUrl: URL(string: "https://github.com/\(github).png")!,
-			trailing: AnyView(
-				Image(systemName: "arrow.up.right")
+			NBSection(.localized("License")) {
+				Text("Open-Source software licensed under AGPL-3.0. Built using open-source components from Feather, Ksign, and SideStore.")
+					.font(.footnote)
 					.foregroundStyle(.secondary)
-			)
-		)
-		.onTapGesture {
-			if let url = URL(string: "https://github.com/\(github)") {
-				UIApplication.shared.open(url)
 			}
 		}
 	}
