@@ -1,24 +1,23 @@
 
 <img src="https://github.com/user-attachments/assets/986892f9-c32f-448d-a24e-ba8659203fbf" height="200">
 
-# Ksign 
+# ApexStore 
 [![GitHub Release](https://img.shields.io/github/v/release/nyasami/ksign?style=for-the-badge&color=3c94fc)](https://github.com/nyasami/ksign/releases/latest) 
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/nyasami/ksign/total?style=for-the-badge&color=6bc563)](https://github.com/nyasami/ksign/releases)
 
-Yet another codesigning app, have you ever wondered what if Feather and Esign had a child?
+Had you ever wished fpr an ALL-in-One Signer?
+Here is one.
 
 ## Why?
-Since Esign is end of service so people been moving to other signing apps, but Esign was a really big part of the community, so with the help of Feather as the base app, I tried to recreate Esign as close as possible so you guys can easier to get familiar and less app switching for smooth sideloading.
-
-Another reason is this app was built specifically for Khoindvn to share his certificates, allowing more people to access to sideloading without even have to buy a certificate!
+Have you been tired of switching apps and have limits and so on. Now its over!
 
 ## Help
 You can create your Issue at [Issue](https://github.com/Nyasami/Ksign-public/issues), this will also be the place for you to request a new feature so feel free to make one!
 
-You can also join Ksign Discord [here](https://discord.gg/sfbZfQzVdQ) for better communication.
+You can also join ApexStore Discord [here](https://discord.gg/AjcZsDkXd) for better communication.
 
 ## Download
-Go to [Releases](https://github.com/Nyasami/Ksign-public/releases) and download the newest ipa from there.
+Go to [Releases](https://github.com/Jamule-smew/ApexStore/releases) and download the newest ipa from there.
 
 ## Star History
 
