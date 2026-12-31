@@ -18,8 +18,8 @@ struct SettingsDonationCellView: View {
 				_title()
 				
 				_benefit(
-					.localized("Show Your Support"),
-					.localized("Show your support by donating! If you're unable to donate, spreading the word works too!"),
+					.localized("Show Your Support will be Added"),
+					.localized("If you want to support spreading words is just fine!"),
 					systemName: "heart.fill"
 				)
 				
