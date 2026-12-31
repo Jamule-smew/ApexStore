@@ -23,11 +23,11 @@ struct SettingsDonationCellView: View {
 					systemName: "heart.fill"
 				)
 				
-				Button() {
+				/*Button() {
 					UIApplication.open(site)
 				} label: {
 					_sheetButton(.localized("Donate"))
-				}
+				}*/
 				.frame(height: 45)
 			}
 			.padding(.vertical, 12)
